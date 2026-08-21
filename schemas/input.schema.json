@@ -1,0 +1,1 @@
+{"type":"object","properties":{"budget":{"type":["number","null"]},"human_approval":{"type":"boolean"}}}
